@@ -18,13 +18,13 @@ TensorIO Android project roadmap as of May, 2019.
   <tr>
     <td></td>
     <td>0.2.0</td>
-    <td></td>
+    <td>Decouple TF Lite implementation from Core implementation</td>
     <td></td>
   </tr>
   <tr>
     <td></td>
     <td>0.3.0</td>
-    <td></td>
+    <td>Structure project into independent submodules</td>
     <td></td>
   </tr>
   <tr>
