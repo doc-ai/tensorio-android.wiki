@@ -65,7 +65,7 @@ TensorIO Android project roadmap as of May, 2019.
   </tr>
   <tr>
     <td></td>
-    <td>1.0</td>
+    <td>1.0.0</td>
     <td></td>
     <td></td>
   </tr>
