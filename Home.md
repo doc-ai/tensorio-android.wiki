@@ -1,6 +1,6 @@
 ## Roadmap
 
-TensorIO Android project roadmap as of April, 2019.
+TensorIO Android project roadmap as of May, 2019.
 
 <table>
   <tr>
