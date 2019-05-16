@@ -66,7 +66,7 @@ TensorIO Android project roadmap as of May, 2019.
   <tr>
     <td></td>
     <td>1.0.0</td>
-    <td></td>
+    <td>Stabilize API, version 1.0 public release</td>
     <td></td>
   </tr>
 </table>
